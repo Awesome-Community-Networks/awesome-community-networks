@@ -1,12 +1,12 @@
 # Broken Links Report
 
-Generated: 2026-11-08 04:42 UTC
+Generated: 2026-11-15 05:01 UTC
 
 **4 broken link(s) found** out of 64 total URLs in `README.md`.
 
 ## Broken Links
 
-- [ ] `https://rhizomatica.org/` - HTTP 401
+- [ ] `https://montelibre.net/` - Timeout or DNS failure (000)
 - [ ] `https://www.autistici.org/mailman/listinfo/libremesh` - Timeout or DNS failure (000)
 - [ ] `https://www.awmn.net/` - HTTP 403
 - [ ] `https://www2.vcn.bc.ca/` - HTTP 403
