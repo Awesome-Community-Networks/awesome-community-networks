@@ -1,11 +1,13 @@
 # Broken Links Report
 
-Generated: 2026-11-15 05:01 UTC
+Generated: 2026-11-22 05:20 UTC
 
-**4 broken link(s) found** out of 64 total URLs in `README.md`.
+**6 broken link(s) found** out of 64 total URLs in `README.md`.
 
 ## Broken Links
 
+- [ ] `https://conectividad.altermundi.net/` - HTTP 500
+- [ ] `https://conectividad.altermundi.net/documentacion/` - HTTP 500
 - [ ] `https://montelibre.net/` - Timeout or DNS failure (000)
 - [ ] `https://www.autistici.org/mailman/listinfo/libremesh` - Timeout or DNS failure (000)
 - [ ] `https://www.awmn.net/` - HTTP 403
