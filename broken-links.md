@@ -1,11 +1,12 @@
 # Broken Links Report
 
-Generated: 2026-11-22 05:20 UTC
+Generated: 2026-11-29 05:51 UTC
 
-**6 broken link(s) found** out of 64 total URLs in `README.md`.
+**7 broken link(s) found** out of 64 total URLs in `README.md`.
 
 ## Broken Links
 
+- [ ] `https://cnlearning.apc.org/` - Timeout or DNS failure (000)
 - [ ] `https://conectividad.altermundi.net/` - HTTP 500
 - [ ] `https://conectividad.altermundi.net/documentacion/` - HTTP 500
 - [ ] `https://montelibre.net/` - Timeout or DNS failure (000)
