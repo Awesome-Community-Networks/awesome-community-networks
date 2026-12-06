@@ -1,15 +1,16 @@
 # Broken Links Report
 
-Generated: 2026-11-29 05:51 UTC
+Generated: 2026-12-06 06:01 UTC
 
-**7 broken link(s) found** out of 64 total URLs in `README.md`.
+**8 broken link(s) found** out of 64 total URLs in `README.md`.
 
 ## Broken Links
 
-- [ ] `https://cnlearning.apc.org/` - Timeout or DNS failure (000)
+- [ ] `http://wiki.ninux.org/` - Timeout or DNS failure (000)
 - [ ] `https://conectividad.altermundi.net/` - HTTP 500
 - [ ] `https://conectividad.altermundi.net/documentacion/` - HTTP 500
 - [ ] `https://montelibre.net/` - Timeout or DNS failure (000)
+- [ ] `https://openwrt.org/toh/openwrt/one` - Timeout or DNS failure (000)
 - [ ] `https://www.autistici.org/mailman/listinfo/libremesh` - Timeout or DNS failure (000)
 - [ ] `https://www.awmn.net/` - HTTP 403
 - [ ] `https://www2.vcn.bc.ca/` - HTTP 403
