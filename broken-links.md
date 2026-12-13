@@ -1,16 +1,17 @@
 # Broken Links Report
 
-Generated: 2026-12-06 06:01 UTC
+Generated: 2026-12-13 11:54 UTC
 
-**8 broken link(s) found** out of 64 total URLs in `README.md`.
+**9 broken link(s) found** out of 64 total URLs in `README.md`.
 
 ## Broken Links
 
-- [ ] `http://wiki.ninux.org/` - Timeout or DNS failure (000)
+- [ ] `https://comconnectivity.org/` - Timeout or DNS failure (000)
+- [ ] `https://commonroom.info/` - HTTP 403
+- [ ] `https://commonroom.info/category/library/` - HTTP 403
 - [ ] `https://conectividad.altermundi.net/` - HTTP 500
 - [ ] `https://conectividad.altermundi.net/documentacion/` - HTTP 500
 - [ ] `https://montelibre.net/` - Timeout or DNS failure (000)
-- [ ] `https://openwrt.org/toh/openwrt/one` - Timeout or DNS failure (000)
 - [ ] `https://www.autistici.org/mailman/listinfo/libremesh` - Timeout or DNS failure (000)
 - [ ] `https://www.awmn.net/` - HTTP 403
 - [ ] `https://www2.vcn.bc.ca/` - HTTP 403
