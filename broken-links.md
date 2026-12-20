@@ -1,17 +1,17 @@
 # Broken Links Report
 
-Generated: 2026-12-13 11:54 UTC
+Generated: 2026-12-20 03:50 UTC
 
 **9 broken link(s) found** out of 64 total URLs in `README.md`.
 
 ## Broken Links
 
-- [ ] `https://comconnectivity.org/` - Timeout or DNS failure (000)
 - [ ] `https://commonroom.info/` - HTTP 403
 - [ ] `https://commonroom.info/category/library/` - HTTP 403
 - [ ] `https://conectividad.altermundi.net/` - HTTP 500
 - [ ] `https://conectividad.altermundi.net/documentacion/` - HTTP 500
 - [ ] `https://montelibre.net/` - Timeout or DNS failure (000)
+- [ ] `https://rhizomatica.org/` - Timeout or DNS failure (000)
 - [ ] `https://www.autistici.org/mailman/listinfo/libremesh` - Timeout or DNS failure (000)
 - [ ] `https://www.awmn.net/` - HTTP 403
 - [ ] `https://www2.vcn.bc.ca/` - HTTP 403
