@@ -1,11 +1,12 @@
 # Broken Links Report
 
-Generated: 2026-12-20 03:50 UTC
+Generated: 2026-12-27 04:33 UTC
 
-**9 broken link(s) found** out of 64 total URLs in `README.md`.
+**10 broken link(s) found** out of 64 total URLs in `README.md`.
 
 ## Broken Links
 
+- [ ] `https://comconnectivity.org/` - Timeout or DNS failure (000)
 - [ ] `https://commonroom.info/` - HTTP 403
 - [ ] `https://commonroom.info/category/library/` - HTTP 403
 - [ ] `https://conectividad.altermundi.net/` - HTTP 500
